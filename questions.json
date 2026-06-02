@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "subject": "Database",
+    "level": "Easy",
+    "question_text": "What uniquely identifies each record in a table?",
+    "correct_answer": "Primary key"
+  },
+  {
+    "id": 2,
+    "subject": "Database",
+    "level": "Easy",
+    "question_text": "What database object stores records?",
+    "correct_answer": "Table"
+  },
+  {
+    "id": 3,
+    "subject": "Database",
+    "level": "Easy",
+    "question_text": "What is a single row in a table called?",
+    "correct_answer": "Record"
+  },
+  {
+    "id": 4,
+    "subject": "Database",
+    "level": "Easy",
+    "question_text": "What is a single column in a table called?",
+    "correct_answer": "Field"
+  },
+  {
+    "id": 5,
+    "subject": "Database",
+    "level": "Easy",
+    "question_text": "What language is used to query databases?",
+    "correct_answer": "SQL"
+  },
+  {
+    "id": 6,
+    "subject": "Database",
+    "level": "Medium",
+    "question_text": "What command retrieves data from a database?",
+    "correct_answer": "SELECT"
+  },
+  {
+    "id": 7,
+    "subject": "Database",
+    "level": "Medium",
+    "question_text": "What command adds new data to a table?",
+    "correct_answer": "INSERT"
+  },
+  {
+    "id": 8,
+    "subject": "Database",
+    "level": "Medium",
+    "question_text": "What links two database tables together?",
+    "correct_answer": "Foreign key"
+  },
+  {
+    "id": 9,
+    "subject": "Database",
+    "level": "Medium",
+    "question_text": "What command changes existing data?",
+    "correct_answer": "UPDATE"
+  },
+  {
+    "id": 10,
+    "subject": "Database",
+    "level": "Medium",
+    "question_text": "What command removes data?",
+    "correct_answer": "DELETE"
+  },
+  {
+    "id": 11,
+    "subject": "Database",
+    "level": "Hard",
+    "question_text": "What process reduces data duplication?",
+    "correct_answer": "Normalisation"
+  },
+  {
+    "id": 12,
+    "subject": "Database",
+    "level": "Hard",
+    "question_text": "What diagram shows database table relationships?",
+    "correct_answer": "ERD"
+  },
+  {
+    "id": 13,
+    "subject": "Database",
+    "level": "Hard",
+    "question_text": "What rule keeps foreign keys valid?",
+    "correct_answer": "Referential integrity"
+  },
+  {
+    "id": 14,
+    "subject": "Database",
+    "level": "Hard",
+    "question_text": "What type of database stores data in tables?",
+    "correct_answer": "Relational database"
+  },
+  {
+    "id": 15,
+    "subject": "Database",
+    "level": "Hard",
+    "question_text": "What relationship means many records link to many records?",
+    "correct_answer": "Many to many"
+  },
+  {
+    "id": 16,
+    "subject": "Programming",
+    "level": "Easy",
+    "question_text": "What stores a value in a program?",
+    "correct_answer": "Variable"
+  },
+  {
+    "id": 17,
+    "subject": "Programming",
+    "level": "Easy",
+    "question_text": "What repeats code while a condition is true?",
+    "correct_answer": "Loop"
+  },
+  {
+    "id": 18,
+    "subject": "Programming",
+    "level": "Easy",
+    "question_text": "What is reusable code called?",
+    "correct_answer": "Function"
+  },
+  {
+    "id": 19,
+    "subject": "Programming",
+    "level": "Easy",
+    "question_text": "What is a mistake in code called?",
+    "correct_answer": "Bug"
+  },
+  {
+    "id": 20,
+    "subject": "Programming",
+    "level": "Easy",
+    "question_text": "What data type stores text?",
+    "correct_answer": "String"
+  },
+  {
+    "id": 21,
+    "subject": "Programming",
+    "level": "Medium",
+    "question_text": "What data type stores whole numbers?",
+    "correct_answer": "Integer"
+  },
+  {
+    "id": 22,
+    "subject": "Programming",
+    "level": "Medium",
+    "question_text": "What data type stores true or false?",
+    "correct_answer": "Boolean"
+  },
+  {
+    "id": 23,
+    "subject": "Programming",
+    "level": "Medium",
+    "question_text": "What decision structure uses true or false?",
+    "correct_answer": "If statement"
+  },
+  {
+    "id": 24,
+    "subject": "Programming",
+    "level": "Medium",
+    "question_text": "What process finds and fixes code errors?",
+    "correct_answer": "Debugging"
+  },
+  {
+    "id": 25,
+    "subject": "Programming",
+    "level": "Medium",
+    "question_text": "What structure stores multiple values?",
+    "correct_answer": "Array"
+  },
+  {
+    "id": 26,
+    "subject": "Programming",
+    "level": "Hard",
+    "question_text": "What programming style uses objects?",
+    "correct_answer": "Object oriented"
+  },
+  {
+    "id": 27,
+    "subject": "Programming",
+    "level": "Hard",
+    "question_text": "What is a blueprint for objects?",
+    "correct_answer": "Class"
+  },
+  {
+    "id": 28,
+    "subject": "Programming",
+    "level": "Hard",
+    "question_text": "What is an instance of a class?",
+    "correct_answer": "Object"
+  },
+  {
+    "id": 29,
+    "subject": "Programming",
+    "level": "Hard",
+    "question_text": "What loop is often used for counting?",
+    "correct_answer": "For loop"
+  },
+  {
+    "id": 30,
+    "subject": "Programming",
+    "level": "Hard",
+    "question_text": "What is data hiding inside a class called?",
+    "correct_answer": "Encapsulation"
+  },
+  {
+    "id": 31,
+    "subject": "Web Development",
+    "level": "Easy",
+    "question_text": "What language structures a web page?",
+    "correct_answer": "HTML"
+  },
+  {
+    "id": 32,
+    "subject": "Web Development",
+    "level": "Easy",
+    "question_text": "What language styles a web page?",
+    "correct_answer": "CSS"
+  },
+  {
+    "id": 33,
+    "subject": "Web Development",
+    "level": "Easy",
+    "question_text": "What language adds interactivity?",
+    "correct_answer": "JavaScript"
+  },
+  {
+    "id": 34,
+    "subject": "Web Development",
+    "level": "Easy",
+    "question_text": "What HTML element creates a link?",
+    "correct_answer": "Anchor tag"
+  },
+  {
+    "id": 35,
+    "subject": "Web Development",
+    "level": "Easy",
+    "question_text": "What HTML element displays an image?",
+    "correct_answer": "Image tag"
+  },
+  {
+    "id": 36,
+    "subject": "Web Development",
+    "level": "Medium",
+    "question_text": "What is the main page of a website usually called?",
+    "correct_answer": "Index page"
+  },
+  {
+    "id": 37,
+    "subject": "Web Development",
+    "level": "Medium",
+    "question_text": "What HTML element sends user input?",
+    "correct_answer": "Form"
+  },
+  {
+    "id": 38,
+    "subject": "Web Development",
+    "level": "Medium",
+    "question_text": "What protocol transfers web pages?",
+    "correct_answer": "HTTP"
+  },
+  {
+    "id": 39,
+    "subject": "Web Development",
+    "level": "Medium",
+    "question_text": "What makes a website fit different screens?",
+    "correct_answer": "Responsive design"
+  },
+  {
+    "id": 40,
+    "subject": "Web Development",
+    "level": "Medium",
+    "question_text": "What CSS property changes text colour?",
+    "correct_answer": "Color"
+  },
+  {
+    "id": 41,
+    "subject": "Web Development",
+    "level": "Hard",
+    "question_text": "What CSS property changes background colour?",
+    "correct_answer": "Background color"
+  },
+  {
+    "id": 42,
+    "subject": "Web Development",
+    "level": "Hard",
+    "question_text": "What tool inspects web pages in a browser?",
+    "correct_answer": "Developer tools"
+  },
+  {
+    "id": 43,
+    "subject": "Web Development",
+    "level": "Hard",
+    "question_text": "What input hides typed characters?",
+    "correct_answer": "Password input"
+  },
+  {
+    "id": 44,
+    "subject": "Web Development",
+    "level": "Hard",
+    "question_text": "What stores small website data in the browser?",
+    "correct_answer": "Cookies"
+  },
+  {
+    "id": 45,
+    "subject": "Web Development",
+    "level": "Hard",
+    "question_text": "What CSS layout system uses rows and columns?",
+    "correct_answer": "Grid"
+  }
+]

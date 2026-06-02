@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Summary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="nav">
+    <a class="brand" href="{{ url_for('restart') }}">
+        
+        <img class="logo-image" src="static/images/logo-image.png" alt="App logo">
+        <span>AutoMark</span>
+    </a>
+    <a class="home-link" href="{{ url_for('restart') }}">Home</a>
+</header>
+    <main class="page">
+        <section class="card summary-card">
+            <h1>Quiz Finished</h1>
+            <p>Well done, {{ student_name }}.</p>
+            <p><strong>Subject:</strong> {{ subject }}</p>
+            <p><strong>Questions answered:</strong> {{ answers_count }}</p>
+
+            <div class="result-box {{ final_level }}">
+                <h2>{{ final_message }}</h2>
+                <p class="score">Total Score: {{ total_score }}/{{ max_score }}</p>
+                <p class="score">Percentage: {{ percentage }}%</p>
+            </div>
+
+            <a class="button-link" href="{{ url_for('restart') }}">Restart Quiz</a>
+        </section>
+    </main>
+</body>
+</html>

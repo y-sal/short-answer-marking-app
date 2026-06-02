@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Automated Short Answer Marking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="nav">
+    <a class="brand" href="{{ url_for('restart') }}">
+        
+        <img class="logo-image" src="static/images/logo-image.png" alt="App logo">
+        <span>AutoMark</span>
+    </a>
+    <a class="home-link" href="{{ url_for('restart') }}">Home</a>
+</header>
+    <main class="page">
+        <section class="card home-card">
+            <h1>Automated Short Answer Marking</h1>
+            <p class="intro">Practise short questions and receive quick AI feedback.</p>
+
+            <div class="help-box">
+                <strong>How it works</strong>
+                <p>Choose a subject, answer easy, medium and hard questions, and receive feedback that includes the correct answer.</p>
+            </div>
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+
+            <form method="POST">
+                <label for="student_name">Student Name</label>
+                <input type="text" id="student_name" name="student_name" placeholder="Enter your name">
+
+                <label for="subject">Choose Subject</label>
+                <select id="subject" name="subject">
+                    {% for subject in subjects %}
+                        <option value="{{ subject }}">{{ subject }}</option>
+                    {% endfor %}
+                </select>
+
+                <button type="submit">Start Quiz</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="nav">
+    <a class="brand" href="{{ url_for('restart') }}">
+        
+         <img class="logo-image" src="static/images/logo-image.png" alt="App logo">
+        <span>AutoMark</span>
+    </a>
+    <a class="home-link" href="{{ url_for('restart') }}">Home</a>
+</header>
+    <main class="page">
+        <section class="card quiz-card">
+            <h1>{{ subject }} Quiz</h1>
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+
+            {% if question %}
+                <div class="top-row">
+                    <p class="question-count">Question {{ question_number }} of {{ total_questions }}</p>
+                    <p class="level-badge {{ question.level|lower }}">{{ question.level }} level</p>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: {{ progress }}%;"></div>
+                </div>
+
+                <div class="question-box">
+                    <h2>{{ question.question_text }}</h2>
+                </div>
+
+                {% if score is none %}
+                    <form method="POST">
+                        <label for="student_answer">Enter your answer</label>
+                        <textarea id="student_answer" name="student_answer" rows="4" placeholder="Write your answer here"></textarea>
+                        <button type="submit">Submit Answer</button>
+                    </form>
+                {% else %}
+                    <div class="result-box {{ score_level }}">
+                        <h3>{{ score_message }}</h3>
+                        <p class="score">Score: {{ score }}/5</p>
+                        <p><strong>Feedback:</strong> {{ feedback }}</p>
+                    </div>
+
+                    {% if question_number == total_questions %}
+                        <a class="button-link" href="{{ url_for('next_question') }}">View Summary</a>
+                    {% else %}
+                        <a class="button-link" href="{{ url_for('next_question') }}">Next Question</a>
+                    {% endif %}
+                {% endif %}
+            {% endif %}
+        </section>
+    </main>
+</body>
+</html>
